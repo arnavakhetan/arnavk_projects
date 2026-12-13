@@ -1,0 +1,30 @@
+{
+  "balanced_accuracy": 0.6369869818335281,
+  "macro_f1": 0.5939542393613411,
+  "confusion_matrix [[M->M, M->F],[F->M, F->F]]": [
+    [
+      6884,
+      3507
+    ],
+    [
+      1178,
+      1854
+    ]
+  ],
+  "band_0.00": {
+    "share_determined": 1.0,
+    "balanced_acc_on_determined": 0.6369869818335281
+  },
+  "band_0.05": {
+    "share_determined": 0.7735975564329881,
+    "balanced_acc_on_determined": 0.6624174224465911
+  },
+  "band_0.10": {
+    "share_determined": 0.55747597407435,
+    "balanced_acc_on_determined": 0.6982982713875048
+  },
+  "band_0.15": {
+    "share_determined": 0.36713104373090966,
+    "balanced_acc_on_determined": 0.7335593747712131
+  }
+}

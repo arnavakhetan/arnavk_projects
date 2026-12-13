@@ -1,0 +1,7 @@
+test_data_gender.csv
+.DS_Store
+venv/
+.ipynb_checkpoints/
+data/
+models/
+__pycache__/

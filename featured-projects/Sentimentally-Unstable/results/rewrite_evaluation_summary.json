@@ -1,0 +1,14 @@
+{
+  "requested_examples": 200,
+  "completed_examples": 200,
+  "errors": 0,
+  "target_success_rate": 0.32,
+  "mean_prob_before": 0.09327698727671468,
+  "mean_prob_after": 0.319704736418209,
+  "mean_prob_change": 0.2264277491414943,
+  "mean_similarity": 0.865683,
+  "mean_word_edits": 5.02,
+  "mean_char_edits": 19.575,
+  "mean_word_change_pct": 38.744,
+  "mean_char_change_pct": 27.531499999999998
+}

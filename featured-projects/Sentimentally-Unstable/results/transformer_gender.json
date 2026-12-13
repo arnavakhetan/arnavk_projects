@@ -1,0 +1,92 @@
+{
+  "model": "distilbert-base-uncased",
+  "best_epoch": 1,
+  "args": {
+    "model": "distilbert-base-uncased",
+    "epochs": 2,
+    "batch_size": 32,
+    "lr": 3e-05,
+    "max_len": 64,
+    "class_weight_power": 1.0,
+    "limit": 0,
+    "out_dir": "models/gender_distilbert",
+    "seed": 42
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6233015558481216,
+      "threshold": 0.5400000000000003,
+      "val_balanced_accuracy": 0.6755943270766722,
+      "val_macro_f1": 0.6381848556864218,
+      "seconds": 401
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.5174574295759201,
+      "threshold": 0.5300000000000002,
+      "val_balanced_accuracy": 0.6714262563696275,
+      "val_macro_f1": 0.6278825164278588,
+      "seconds": 4062
+    }
+  ],
+  "test": {
+    "threshold": 0.5400000000000003,
+    "balanced_accuracy": 0.6848450201348895,
+    "macro_f1": 0.6469338078235805,
+    "confusion_matrix [[M->M, M->F],[F->M, F->F]]": [
+      [
+        7577,
+        2814
+      ],
+      [
+        1090,
+        1942
+      ]
+    ]
+  },
+  "val_band_sweep": {
+    "band_0.00": {
+      "share_determined": 1.0,
+      "balanced_acc_on_determined": 0.6755943270766722
+    },
+    "band_0.05": {
+      "share_determined": 0.8668380462724936,
+      "balanced_acc_on_determined": 0.6975841556135444
+    },
+    "band_0.10": {
+      "share_determined": 0.7406536907822255,
+      "balanced_acc_on_determined": 0.7221842866323908
+    },
+    "band_0.15": {
+      "share_determined": 0.6105765699596034,
+      "balanced_acc_on_determined": 0.7494652398476007
+    },
+    "band_0.20": {
+      "share_determined": 0.48336393683437384,
+      "balanced_acc_on_determined": 0.7718794199254426
+    }
+  },
+  "test_band_sweep": {
+    "band_0.00": {
+      "share_determined": 1.0,
+      "balanced_acc_on_determined": 0.6848450201348895
+    },
+    "band_0.05": {
+      "share_determined": 0.8766296654995157,
+      "balanced_acc_on_determined": 0.7094847855252722
+    },
+    "band_0.10": {
+      "share_determined": 0.7513223571481785,
+      "balanced_acc_on_determined": 0.7314230788773903
+    },
+    "band_0.15": {
+      "share_determined": 0.6202041272442822,
+      "balanced_acc_on_determined": 0.7628356621958545
+    },
+    "band_0.20": {
+      "share_determined": 0.4881174104149594,
+      "balanced_acc_on_determined": 0.7964169065243231
+    }
+  }
+}
